@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there 👋, I'm Nyx
 
-<!--
-**JustARandomGuy87654/JustARandomGuy87654** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇵🇹 Based in Portugal | Cybersecurity Enthusiast | Software Developer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I'm passionate about coding and cybersecurity. Over the past 3 years, I've been building projects, helping people with cybersec stuff and other things.
+Ngl, i don't really like the thing to be full professional, so a lot of times i'm not very professional and just use informal language to chill.
+
+- 💻 **Languages & Tools:** Python, Bash, C#  
+- 🔒 **Cybersecurity:** Malware research & creation, Reverse Engine
+- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 **Languages:** Portuguese, English, Spanish
+
+---
+
+That was all, have a nice day!
+
